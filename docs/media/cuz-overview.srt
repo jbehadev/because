@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:12,821
+This is because. The command is cuz. Use it to review the work of a coding agent. You do not read a long diff. You read the work, and the reasons for it. This video uses cuz demo, which shows sample sessions.
+
+2
+00:00:13,621 --> 00:00:26,059
+The screen has three columns. The left column shows the sessions. The middle column shows each input that you gave the agent, and the response to it. The right column shows the files that the input changed.
+
+3
+00:00:26,921 --> 00:00:38,996
+Each session is one conversation with the agent. Sessions run in parallel. Push n to start a new session. The list also shows earlier sessions, which cuz reads from your Claude Code history.
+
+4
+00:00:39,796 --> 00:00:51,337
+Each input has a summary of one sentence, after the arrow. A small model writes this summary when the agent stops. Below it, you see the number of files, the time, the cost, and the commit.
+
+5
+00:00:52,137 --> 00:01:04,575
+Push Enter to read an input in full. The reader shows all the text that you typed, and all the text that the agent wrote. The bracket keys go to the previous or the next input. Push Escape to go back.
+
+6
+00:01:05,375 --> 00:01:14,185
+Now select an input that changed files. The Changes column shows each file, a summary of the change in that file, and the size of the patch.
+
+7
+00:01:14,985 --> 00:01:26,676
+Push Enter to open the file in the code pane. A bar in the margin marks the lines that this input wrote. Removed lines fold into one line. Push n to go to the next change of this input.
+
+8
+00:01:27,476 --> 00:01:36,607
+On a line, push capital W to ask why the line is there. cuz shows the input, the summary, and what the agent thought and said when it wrote that line.
+
+9
+00:01:37,407 --> 00:01:44,660
+Push v to see the text of the model in place of the generated labels. Push t to see the full transcript of the session.
+
+10
+00:01:47,707 --> 00:01:58,523
+To give the agent a new input, push i and type. Enter sends the input. Start an input with an exclamation mark to run a shell command. Control C clears the draft.
+
+11
+00:02:00,107 --> 00:02:10,069
+In a live session, cuz runs Claude Code in your repository. To start, run cuz in a git repository. This is the end of the overview of because.
+

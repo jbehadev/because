@@ -13,6 +13,15 @@ stops. SQLite keeps the summary with the commit, the file, and the patch. Thus
 the summary stays after the session ends, and you can share it through the
 repository.
 
+## Overview video
+
+[![The three columns of cuz, with sample sessions. Select the image to play the video.](docs/media/cuz-overview.png)](docs/media/cuz-overview.mp4)
+
+The video shows `cuz demo` in two minutes, with a voiceover. It shows the
+three columns, the reader, the code pane, and the composer. The video file
+contains English subtitles. The same subtitles are also in
+[`docs/media/cuz-overview.srt`](docs/media/cuz-overview.srt).
+
 ## Status
 
 Status: **walking skeleton with a live agent.**
